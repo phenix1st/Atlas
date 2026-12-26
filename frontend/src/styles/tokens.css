@@ -1,0 +1,58 @@
+:root {
+  /* Brand & Surface Palette */
+  --color-bg-primary: #080e19;
+  --color-bg-secondary: #101b2c;
+  --color-bg-card: #15243a;
+  --color-bg-card-hover: #1a2d47;
+  --color-bg-elevated: #182942;
+
+  /* Accent Colors */
+  --color-primary: #3788f5;
+  --color-primary-hover: #2a76de;
+  --color-accent: #65aaff;
+  --color-primary-soft: rgba(55, 136, 245, 0.14);
+  --color-primary-border: rgba(101, 170, 255, 0.28);
+
+  /* Text */
+  --color-text-primary: #edf2fa;
+  --color-text-secondary: #91a1b5;
+  --color-text-muted: #64758b;
+
+  /* Semantic Status */
+  --color-success: #52d6a0;
+  --color-success-soft: rgba(82, 214, 160, 0.14);
+  --color-warning: #ffc66d;
+  --color-warning-soft: rgba(255, 198, 109, 0.14);
+  --color-danger: #f16c75;
+  --color-danger-soft: rgba(241, 108, 117, 0.14);
+
+  /* Borders */
+  --color-border-subtle: rgba(145, 161, 181, 0.14);
+  --color-border-default: rgba(145, 161, 181, 0.22);
+  --color-border-strong: rgba(145, 161, 181, 0.34);
+
+  /* Typography */
+  --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(4, 8, 16, 0.28);
+  --shadow-md: 0 10px 30px rgba(4, 8, 16, 0.42);
+  --shadow-lg: 0 24px 64px rgba(3, 7, 14, 0.58);
+  --shadow-glow: 0 0 40px rgba(55, 136, 245, 0.16);
+
+  /* Layout */
+  --container-max: 1240px;
+  --nav-height: 76px;
+
+  /* Transitions */
+  --transition-fast: 160ms ease;
+  --transition-normal: 240ms ease;
+}

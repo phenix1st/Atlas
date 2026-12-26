@@ -1,0 +1,32 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-text-primary);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  font-size: 1.125rem;
+  line-height: 1;
+  user-select: none;
+}
+
+.mark {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.wordmark {
+  display: inline-block;
+}
+
+.sm {
+  font-size: 1rem;
+  gap: 8px;
+}
+
+.sm .mark {
+  width: 28px;
+  height: 28px;
+}
